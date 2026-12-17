@@ -1,1 +1,1 @@
-print("HELLO MYSORE")
+print("HELLO INDIA")

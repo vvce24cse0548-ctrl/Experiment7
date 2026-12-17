@@ -1,1 +1,1 @@
-print("HELLO INDIA")
+print("HELLO KARNATAKA")

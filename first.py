@@ -1,1 +1,1 @@
-print("HELLO KARNATAKA")
+print("HELLO People")
